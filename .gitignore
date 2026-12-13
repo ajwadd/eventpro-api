@@ -1,0 +1,31 @@
+# Build
+target/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Secrets & Environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+application-local.yml
+application-local.properties
+application-secrets.yml
+application-secrets.properties
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+README.md
