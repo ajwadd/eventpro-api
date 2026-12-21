@@ -29,3 +29,4 @@ application-secrets.properties
 .DS_Store
 Thumbs.db
 README.md
+postman/
